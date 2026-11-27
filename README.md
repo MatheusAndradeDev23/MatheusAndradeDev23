@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Banner pessoal">
+  <img src="Montreal Canadiens-Inspired Stripe Banner.png" width="100%" alt="Banner pessoal">
 </p>
 # Matheus Andrade
 
