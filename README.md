@@ -16,7 +16,6 @@ Acredito em disciplina, consistência e na importância de construir as coisas n
 
 ### Interests
 
-- 🏒 Hockey
 - 📚 Books & learning
 - 🌎 Travel & different cultures
 - 🦖 Dinosaurs
